@@ -8,7 +8,7 @@ namespace MauiAppHotel
         {
             new Quarto()
             {
-                Descricao = "Suíte Super Luxo",
+                Descricao = "Suíte Super LuxoMAIS COISA",
                 ValorDiariaAdulto = 110.0,
                 ValorDiariaCrianca = 55.0
             },
